@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "fleerix_electricity"
+version = "0.1.0"
+displayName = "Fleerix's Electricity Mod"
+description = '''
+A technology mod built around a simplified but real electrical grid: volts, amps, resistance,
+line losses and cable ratings, with industry, fossil fuels, renewables and nuclear to come.
+'''
+
+[[dependencies.fleerix_electricity]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.fleerix_electricity]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

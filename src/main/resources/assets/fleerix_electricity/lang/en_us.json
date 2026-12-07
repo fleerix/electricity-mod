@@ -1,0 +1,9 @@
+{
+  "itemGroup.fleerix_electricity": "Fleerix's Electricity Mod",
+  "item.fleerix_electricity.multimeter": "Multimeter",
+  "block.fleerix_electricity.generator": "Test Generator (400 V, 100 kW)",
+  "block.fleerix_electricity.load": "Test Load (10 kW)",
+  "block.fleerix_electricity.cable_copper_6": "Copper Cable 6 mm2",
+  "block.fleerix_electricity.cable_copper_25": "Copper Cable 25 mm2",
+  "block.fleerix_electricity.cable_copper_95": "Copper Cable 95 mm2"
+}
