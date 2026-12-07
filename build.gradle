@@ -18,7 +18,7 @@ repositories {
 
 neoForge {
     // 21.1.x = Minecraft 1.21.1. Pin an exact version (e.g. 21.1.172) once it builds.
-    version = '21.1.+'
+    version = '21.1.262'
 
     runs {
         client { client() }
